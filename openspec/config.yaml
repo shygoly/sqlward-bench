@@ -1,0 +1,12 @@
+schema: spec-driven
+context: |
+  Independent public benchmark for SQL understanding, agent assistance, policy and runtime performance.
+  Python is permitted here, never in the SqlWard runtime repository.
+  Use only licensed public or synthetic data; no secrets or private source material.
+rules:
+  proposal:
+    - State hypothesis, baseline, scope and measurable acceptance.
+  design:
+    - Freeze protocol, dataset, versions, budget and statistical methods before evaluation.
+  tasks:
+    - Record actual commands, artifact digests, failures and independent review; never fabricate results.
